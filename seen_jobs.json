@@ -2000,8 +2000,8 @@
     "url": "https://go.vansh.nyc/Sr"
   },
   "https://go.vansh.nyc/ss": {
-    "title": "Embedded Software Engineer Intern",
-    "url": "https://go.vansh.nyc/Ss"
+    "title": "Enterprise Architecture Software Engineer & Architect Intern",
+    "url": "https://go.vansh.nyc/SS"
   },
   "https://go.vansh.nyc/sz": {
     "title": "CST Application Engineer Intern, Silicon",
@@ -4120,8 +4120,8 @@
     "url": "https://go.vansh.nyc/1ni"
   },
   "https://go.vansh.nyc/1nn": {
-    "title": "Data Scientist Intern",
-    "url": "https://go.vansh.nyc/1nn"
+    "title": "Firmware Engineer Intern",
+    "url": "https://go.vansh.nyc/1NN"
   },
   "https://go.vansh.nyc/1np": {
     "title": "Systems Intern, Multiple Teams",
@@ -4292,8 +4292,8 @@
     "url": "https://go.vansh.nyc/1pL"
   },
   "https://go.vansh.nyc/1pm": {
-    "title": "Data Science Intern",
-    "url": "https://go.vansh.nyc/1Pm"
+    "title": "Software Engineer Intern, Connected Systems",
+    "url": "https://go.vansh.nyc/1PM"
   },
   "https://go.vansh.nyc/1pn": {
     "title": "Data Management Intern",
@@ -4580,8 +4580,8 @@
     "url": "https://go.vansh.nyc/1sd"
   },
   "https://go.vansh.nyc/1se": {
-    "title": "Information Security Analyst Co-op",
-    "url": "https://go.vansh.nyc/1se"
+    "title": "Software Engineer Embedded Systems I Intern",
+    "url": "https://go.vansh.nyc/1sE"
   },
   "https://go.vansh.nyc/1si": {
     "title": "Machine Learning Engineer Intern, E-Commerce Recommendation Mall",
@@ -5988,8 +5988,8 @@
     "url": "https://go.vansh.nyc/1rH"
   },
   "https://go.vansh.nyc/1sl": {
-    "title": "Developer Intern, Financial & People Systems",
-    "url": "https://go.vansh.nyc/1sl"
+    "title": "Data Integration Developer Intern",
+    "url": "https://go.vansh.nyc/1Sl"
   },
   "https://go.vansh.nyc/1sn": {
     "title": "Operations Data Analyst Intern",
@@ -15478,5 +15478,33 @@
   "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027": {
     "title": "Robotics - System Admin Engineer Intern 2027",
     "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027"
+  },
+  "https://go.vansh.nyc/1sk": {
+    "title": "Data Engineer Intern",
+    "url": "https://go.vansh.nyc/1Sk"
+  },
+  "https://hckd.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/2040156": {
+    "title": "Electronic Data Interchange Intern",
+    "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156"
+  },
+  "https://jj.wd5.myworkdayjobs.com/jj/job/tempo-maidenhead-berkshire-united-kingdom/summer-intern---ai-ml_r-113002": {
+    "title": "AI/ML Intern",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002"
+  },
+  "https://asml.wd3.myworkdayjobs.com/asmlext1/job/wilton-ct-usa/internship---electronics-development_j-00356209": {
+    "title": "Electrical Connectivity Design Engineering Intern - Electronics Development",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209"
+  },
+  "https://costar.wd1.myworkdayjobs.com/confidential/job/us-va-richmond/data-science-intern---richmond--va--summer-2027-_r40140-1": {
+    "title": "Data Science Intern",
+    "url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1"
+  },
+  "https://recruiting.ultipro.ca/ham5000hamm/jobboard/d886e470-2a21-498f-9532-54d7b09cb302/opportunitydetail?opportunityid=e30ceaf5-d981-44b4-9348-bd71f8ae6a63": {
+    "title": "HRIS & Data Analytics Co-op",
+    "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63"
+  },
+  "https://jobs.advanced-energy.com/job/fort-collins-intern-firmware-engineer-spring-2027-co-80525/1455962400/?ats=successfactors": {
+    "title": "Firmware Engineer Intern",
+    "url": "https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors"
   }
 }
