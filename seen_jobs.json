@@ -4256,12 +4256,12 @@
     "url": "https://go.vansh.nyc/1Ob"
   },
   "https://go.vansh.nyc/1oc": {
-    "title": "Cybersecurity, Governance & Security Engineering Intern, Media Tech",
-    "url": "https://go.vansh.nyc/1oC"
+    "title": "Data Science & Analytics Engineering Intern",
+    "url": "https://go.vansh.nyc/1OC"
   },
   "https://go.vansh.nyc/1oe": {
-    "title": "Data, AI & Machine Learning Intern, Media Tech",
-    "url": "https://go.vansh.nyc/1oE"
+    "title": "Pharmacy Services Data Analytics Intern",
+    "url": "https://go.vansh.nyc/1Oe"
   },
   "https://go.vansh.nyc/1oo": {
     "title": "Data Science Intern, Advertising & Partnerships",
@@ -4608,8 +4608,8 @@
     "url": "https://go.vansh.nyc/1t0"
   },
   "https://go.vansh.nyc/1t5": {
-    "title": "Data Science Intern",
-    "url": "https://go.vansh.nyc/1t5"
+    "title": "AI Application Developer Intern",
+    "url": "https://go.vansh.nyc/1T5"
   },
   "https://go.vansh.nyc/1t7": {
     "title": "Software Engineer Intern",
@@ -15602,5 +15602,21 @@
   "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009": {
     "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
     "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"
+  },
+  "https://go.vansh.nyc/1t6": {
+    "title": "Data Analyst Intern",
+    "url": "https://go.vansh.nyc/1T6"
+  },
+  "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/bellevue-washington/research-intern---umap-2027_r0047689": {
+    "title": "Research Intern",
+    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689"
+  },
+  "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009": {
+    "title": "Operations Technical Data Intern",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/agentic-ai-engineer-intern---summer-2027_jr2028524": {
+    "title": "Agentic AI Engineer Intern - Summer 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524"
   }
 }
