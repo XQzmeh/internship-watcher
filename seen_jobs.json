@@ -780,8 +780,8 @@
     "url": "https://go.vansh.nyc/cO"
   },
   "https://go.vansh.nyc/cp": {
-    "title": "Software Engineer Intern, Security",
-    "url": "https://go.vansh.nyc/cp"
+    "title": "Research Engineer Intern, Ethical Creative and Protective AI Lab",
+    "url": "https://go.vansh.nyc/cP"
   },
   "https://go.vansh.nyc/cq": {
     "title": "Security Research Intern",
@@ -900,8 +900,8 @@
     "url": "https://go.vansh.nyc/EH"
   },
   "https://go.vansh.nyc/ej": {
-    "title": "Firmware Engineer Intern",
-    "url": "https://go.vansh.nyc/Ej"
+    "title": "AI Intern",
+    "url": "https://go.vansh.nyc/EJ"
   },
   "https://go.vansh.nyc/el": {
     "title": "Applied AI Engineer Intern",
@@ -976,12 +976,12 @@
     "url": "https://go.vansh.nyc/Fh"
   },
   "https://go.vansh.nyc/fm": {
-    "title": "Data Science Intern, Innovation & Technology",
-    "url": "https://go.vansh.nyc/fm"
+    "title": "Rotational AI Intern",
+    "url": "https://go.vansh.nyc/fM"
   },
   "https://go.vansh.nyc/fn": {
-    "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
-    "url": "https://go.vansh.nyc/fn"
+    "title": "Firmware Engineer Intern, Optical",
+    "url": "https://go.vansh.nyc/Fn"
   },
   "https://go.vansh.nyc/fr": {
     "title": "Flight Software Engineering Intern, Simulation/Hardware-In-The-Loop",
@@ -20914,5 +20914,17 @@
   "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027": {
     "title": "Cloud Hardware Development Engineer intern, Summer 2027",
     "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027"
+  },
+  "https://go.vansh.nyc/2dy": {
+    "title": "Machine Learning Intern",
+    "url": "https://go.vansh.nyc/2dY"
+  },
+  "https://go.vansh.nyc/2e2": {
+    "title": "Design Engineer Intern",
+    "url": "https://go.vansh.nyc/2e2"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=149488": {
+    "title": "AI Native Hardware & Software Codesign Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488"
   }
 }
